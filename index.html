@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <section class="bg"></section>
+    <header>
+        <div class="container row">
+            <img src="img/logo.svg" alt="">
+
+
+            <button class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav">
+                <ul class="nav-list nav-primary">
+                    <li class="nav-items"><a href="#" class="nav-links">product</a></li>
+                    <li class="nav-items"><a href="#" class="nav-links">features</a></li>
+                    <li class="nav-items"><a href="#" class="nav-links">pricing</a></li>
+                    
+                </ul>
+                <ul class="nav-list nav-secondary">
+                    <li class="nav-items-btn"><a href="#" class="nav-links-btn">login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="intro">
+        <div class="container">
+            <div class="intro-col">
+                <div class="col-1">
+                        <h6> <strong>new</strong> monograph dashboard</h6>
+                        <h1>powerful insights into your team</h1>
+                        <p>Project planning and time tracking <br> for agile teams</p>
+                    <div class="col-1-1">
+                        <button class="demo">schedule a demo</button>
+                        <span>to see a preview</span>
+                    </div>
+                </div>
+
+                <div class="col-2">
+                        <img class="devices" src="img/illustration-devices.svg" alt="">
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+    </section>
+
+
+    <script>
+            let navToggle = document.querySelector('.nav-toggle');
+            let navbar = document.querySelector('.nav')
+
+
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('active');
+                navbar.classList.toggle('nav-visible');
+            } )
+
+    </script>
+    
+</body>
+</html>
